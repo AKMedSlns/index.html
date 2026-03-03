@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name</title>
+  <meta name="description" content="Professional landing page." />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #f1f5f9;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+    h2 {
+      margin-top: 40px;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 8px;
+    }
+    p {
+      color: #cbd5e1;
+    }
+    a {
+      color: #60a5fa;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 18px;
+      background: #3b82f6;
+      color: white;
+      border-radius: 6px;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+    footer {
+      margin-top: 60px;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <h1>Jessup Kenyon, MD</h1>
+    <p>We specialize in medical-legal consulting, including review of medical records.</p>
+
+    <a class="button" href="mailto:youremail@example.com?subject=Website Inquiry">
+      AKMedicalSolutionsLLC@gmail.com
+    </a>
+
+    <div class="card">
+      <h2>About</h2>
+      <p>
+        Write 3–4 sentences about your background, expertise, and what
+        differentiates you.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Services</h2>
+      <p>• Service One – Short explanation</p>
+      <p>• Service Two – Short explanation</p>
+      <p>• Service Three – Short explanation</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>
+        Email:
+        <a href="mailto:youremail@example.com">
+          youremail@example.com
+        </a>
+      </p>
+      <p>
+        Alternate (spam-resistant format):
+        youremail [at] example [dot] com
+      </p>
+    </div>
+
+    <footer>
+      © 2026 Your Name
+    </footer>
+
+  </div>
+</body>
+</html>
